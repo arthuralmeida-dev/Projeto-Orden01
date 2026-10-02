@@ -40,7 +40,7 @@ public class DataSeeder implements CommandLineRunner {
             produto.setNome("Mouse Redragon");
             produto.setPreco(89.99);
             produto.setQuantidade(55);
-            produto.setStatus("Disponível");
+            produto.setStatus("Em estoque");
 
             // Mandando o estoque salvar no banco
             produtoRepository.save(produto);
@@ -49,7 +49,7 @@ public class DataSeeder implements CommandLineRunner {
             produto2.setNome("Teclado Redragon");
             produto2.setPreco(229.99);
             produto2.setQuantidade(75);
-            produto2.setStatus("Disponível");
+            produto2.setStatus("Em estoque");
 
             produtoRepository.save(produto2);
 
